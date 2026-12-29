@@ -2,7 +2,7 @@
 
 # Max Augusto
 
-**Backend Developer · IT Infrastructure Analyst**
+**IT Infrastructure Analyst · Backend Developer**
 
 Betim, Minas Gerais, Brazil
 
@@ -26,6 +26,7 @@ A production logistics SaaS that helps users track operating margins in real tim
 
 ## Selected projects
 
+- [cotacao-santiago](https://github.com/Max-Augusto/cotacao-santiago) — Automated flight-price monitoring (CNF → SCL) with history, charts and a [public dashboard](https://max-augusto.github.io/cotacao-santiago/) updated via GitHub Actions.
 - [Dynamic QR Redirect](https://github.com/Max-Augusto/dynamic-qr-redirect) — Update a QR code destination without reprinting it.
 - [Image Compressor](https://github.com/Max-Augusto/Compressor_imagens) — Desktop application for adjustable JPEG, PNG and WebP compression.
 - [Coin Change](https://github.com/Max-Augusto/dynamic-programming-coin-change) — Minimum-coin solution using dynamic programming.
@@ -51,6 +52,7 @@ SaaS de logística em produção para acompanhar margens operacionais em tempo r
 
 ### Outros projetos
 
+- [cotacao-santiago](https://github.com/Max-Augusto/cotacao-santiago) — Monitoramento automatizado de preços de voos (CNF → SCL), com histórico, gráficos e [painel público](https://max-augusto.github.io/cotacao-santiago/) atualizado via GitHub Actions.
 - [Dynamic QR Redirect](https://github.com/Max-Augusto/dynamic-qr-redirect) — Redirecionamento de QR Codes com destino editável.
 - [Image Compressor](https://github.com/Max-Augusto/Compressor_imagens) — Aplicativo desktop para compressão de imagens.
 - [Coin Change](https://github.com/Max-Augusto/dynamic-programming-coin-change) — Solução de troco mínimo com programação dinâmica.
